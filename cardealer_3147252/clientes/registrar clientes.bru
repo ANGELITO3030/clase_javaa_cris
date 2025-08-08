@@ -1,0 +1,15 @@
+meta {
+  name: registrar clientes
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:3000/clientes
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}
